@@ -38,7 +38,8 @@ _ = load_dotenv(dotenvfile)
 # OpenAI instanciation
 token = os.environ["OPENAI_API_KEY"]
 UsingGitHub = (token[:10]=="github_pat")
-print (f"Token: {token} - Using GitHub: {UsingGitHub}")
+provider = "GitHub Models" if UsingGitHub else "OpenAI"
+print(f"OpenAI API key loaded. Using provider: {provider}")
 print("\n")
 
 endpoint = "https://models.github.ai/inference"

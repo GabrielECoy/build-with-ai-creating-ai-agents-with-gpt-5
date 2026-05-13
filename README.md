@@ -6,14 +6,9 @@ Steps for creating a venv:
 - venv\Scripts\activate      # Windows
 - pip install -r requirements.txt
 
-OpenAI API key — sign up at https://platform.openai.com/signup 
-from: https://platform.openai.com/api-keys
-Name: Key for the Creating AI Agents with GPT‑5 course    
-Secret Key: sk-...xEQA
-Created: Oct 20, 2025
-Last used: Never
-Created by: Gabriel Coy
-Permissions: All
+OpenAI API key — sign up at https://platform.openai.com/signup
+Create keys at https://platform.openai.com/api-keys and store them in environment variables or a local `.env` file.
+Do not commit API keys or personal account details. If a key is accidentally committed, rotate it before sharing the repository.
 
 OpenAI returned 'insufficient_quota'. Information is confusing, but there is probably no API allowance for free accounts. https://platform.openai.com/docs/guides/rate-limits, also see Rate limits in https://platform.openai.com/docs/models/gpt-5
 
@@ -23,7 +18,7 @@ Add a payment method (even if you have free credits)
 Generate a new API key
 Try again
 
-My OpenAI credits from 2023 were expired so I bought new ones, more info at \\CoyTeraStation\Personal\Datos\Accesos y Subscripcion\Accesos\OpenAI
+My OpenAI credits from 2023 were expired, so I needed billing configured before the samples could run.
 
 
 I also tried to use use GitHub models OpenAI 5.0 (from https://github.com/marketplace/models/azure-openai/gpt-5/playground), but GPT5 models were returning "not available" in GitHub models, even when testing in the UI.
@@ -36,14 +31,14 @@ client = OpenAI(
   api_key=os.environ['OPENAI_API_KEY'],base_url=endpoint) #model="openai/gpt-5"
 
 WeatherAPI key — used for the real-time weather tool, sign up at https://www.weatherapi.com
-See \\CoyTeraStation\Personal\Datos\Accesos y Subscripcion\Accesos\WeatherAPI
+Create a WeatherAPI key and store it in `WEATHER_API_KEY` locally.
 I used a Code space for the exercises, but course was expecting to use local drive
 macOS/Linux
 export OPENAI_API_KEY="your_api_key"
 export WEATHER_API_KEY="your_api_key"
 Windows PowerShell
-setx OPENAI_API_KEY "your_api_key"       
 setx OPENAI_API_KEY "your_api_key"
+setx WEATHER_API_KEY "your_api_key"
 
 To import the Key I added a .env file with the OPENAI_API_KEY value in the default folder os.getcwd()
 Default folder: 

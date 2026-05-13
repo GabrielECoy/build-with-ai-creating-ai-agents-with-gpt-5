@@ -10,7 +10,8 @@ os.system('clear') # Linux
 from openai import OpenAI
 token = os.environ["OPENAI_API_KEY"]
 UsingGitHub = (token[:10]=="github_pat")
-print (f"Token: {token} - Using GitHub: {UsingGitHub}")
+provider = "GitHub Models" if UsingGitHub else "OpenAI"
+print(f"OpenAI API key loaded. Using provider: {provider}")
 
 endpoint = "https://models.github.ai/inference"
 model = "gpt-5" # "gpt-4o" # "openai/gpt-4o"

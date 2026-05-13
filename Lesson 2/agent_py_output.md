@@ -2,7 +2,7 @@ Current folder:  /workspaces/build-with-ai-creating-ai-agents-with-gpt-5
 DotEnv file folder:  /workspaces/build-with-ai-creating-ai-agents-with-gpt-5/.env
 
 
-Token: sk-pro **Redacted ** EQA - Using GitHub: False
+OpenAI API key loaded. Using provider: OpenAI
 
 
 Here’s the latest for Winter Garden, FL:
